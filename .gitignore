@@ -20,3 +20,5 @@ obj/
 # Chặn file cấu hình cá nhân
 appsettings.Development.json
 
+hứa thông tin bảo mật
+appsettings.jso
