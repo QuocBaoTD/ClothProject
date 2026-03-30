@@ -1,0 +1,24 @@
+# --- .NET Specific ---
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.db
+*.db-journal
+
+# --- Frontend (React) Specific ---
+**/node_modules/
+**/dist/
+**/client/.env
+.env
+.env.*
+npm-debug.log*
+
+# --- Editor & OS ---
+.vscode/
+.idea/
+.DS_Store
+
+# --- QUAN TRỌNG: KHÔNG CHẶN FILE NÀY ---
+!*.sln

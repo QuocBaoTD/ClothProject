@@ -1,0 +1,22 @@
+# Chặn file môi trường chứa thông tin bảo mật
+**/client/.env
+.env
+.env.*
+
+# Chặn thư mục thư viện (nặng và không cần thiết)
+**/node_modules/
+**/dist/
+
+# Chặn các file rác của Visual Studio & VS Code
+.vs/
+.vscode/
+bin/
+obj/
+*.user
+*.suo
+*.db
+*.db-journal
+
+# Chặn file cấu hình cá nhân
+appsettings.Development.json
+
